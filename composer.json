@@ -31,12 +31,12 @@
         "kevinpapst/adminlte-bundle": "^3.2",
         "nelmio/cors-bundle": "^2.1",
         "phpdocumentor/reflection-docblock": "^5.2",
-        "predis/predis": "^1.1",
+        "predis/predis": "^2.0",
         "react/event-loop": "^1.0",
         "react/socket": "^1.0",
         "react/stream": "^1.0",
         "sensio/framework-extra-bundle": "^6.1",
-        "snc/redis-bundle": "^3.2",
+        "snc/redis-bundle": "^4.7",
         "symfony/asset": "^5.0",
         "symfony/cache": "^5.0",
         "symfony/dotenv": "^5.0",
@@ -56,6 +56,7 @@
         "symfony/translation": "^5.0",
         "symfony/twig-bundle": "^5.0",
         "symfony/validator": "^5.0",
+        "symfony/yaml": "^5.4",
         "twig/twig": "^3.0.3"
     },
     "require-dev": {
