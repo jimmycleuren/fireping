@@ -10,6 +10,8 @@ snc_redis:
             alias: doctrine
             dsn: '%env(resolve:REDIS_URL)%'
             logging: false
-    session:
-        client: default
-        locking: false
+        session:
+            type: predis
+            alias: session
+            dsn: '%env(resolve:REDIS_URL)%'
+            logging: false

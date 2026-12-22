@@ -14,6 +14,9 @@ framework:
   cache:
     pools:
       doctrine.result_cache_pool:
-        adapter: cache.app
+        adapter: cache.adapter.redis
+        provider: snc_redis.doctrine
+        default_lifetime: 3600
+
       doctrine.system_cache_pool:
         adapter: cache.system
